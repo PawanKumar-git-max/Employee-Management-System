@@ -1,0 +1,38 @@
+{
+  "employees": [
+    {
+      "id": 1,
+      "name": "Rahul Sharma",
+      "role": "Developer",
+      "salary": 30000,
+      "department": "IT"
+    },
+    {
+      "id": 2,
+      "name": "Amit Verma",
+      "role": "Designer",
+      "salary": 25000
+    },
+    {
+      "id": 3,
+      "name": "Priya Singh",
+      "role": "HR",
+      "salary": 28000,
+      "department": "HR"
+    },
+    {
+      "id": 1797061514273,
+      "name": "Aman Rathore",
+      "role": "Marketing Lead",
+      "salary": 30000,
+      "department": "Marketing"
+    },
+    {
+      "id": 1797064837114,
+      "name": "Anshul Awasthi",
+      "role": "Developer",
+      "salary": 30000,
+      "department": "IT"
+    }
+  ]
+}
